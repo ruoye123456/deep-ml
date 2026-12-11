@@ -12,4 +12,5 @@ def flatten_consecutive(x: np.ndarray, n: int) -> np.ndarray:
         Array of shape (B, T//n, C*n), or (B, C*n) if T//n == 1.
     """
     B, T, C = x.shape
-    return x.reshape(B, T // n, C * n)
+    x = x.reshape(B, T // n, C * n)
+    return x if T // n != 1 else x.squeeze(axis = 1)
