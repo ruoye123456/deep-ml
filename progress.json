@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:31:50.956Z",
+  "generated_at": "2026-12-11T10:14:36.160Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -195,6 +195,19 @@
       "last_pushed_at": "2026-12-11T03:31:51.405Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1004": {
+      "kind": "problem",
+      "id": "1004",
+      "title": "Implement FlattenConsecutive Layer for Hierarchical Fusion",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1004",
+      "path": "problems/1004-implement-flattenconsecutive-layer-for-hierarchical-fusion",
+      "first_solved_at": "2026-12-11T10:14:36.709Z",
+      "last_pushed_at": "2026-12-11T10:14:36.709Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
