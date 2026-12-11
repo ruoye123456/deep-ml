@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:44:15.430Z",
+  "generated_at": "2026-12-11T13:07:07.573Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -234,6 +234,19 @@
       "last_pushed_at": "2026-12-11T12:44:15.930Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1386": {
+      "kind": "problem",
+      "id": "1386",
+      "title": "Receptive Field of Dilated Causal Convolutions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1386",
+      "path": "problems/1386-receptive-field-of-dilated-causal-convolutions",
+      "first_solved_at": "2026-12-11T13:07:07.841Z",
+      "last_pushed_at": "2026-12-11T13:07:07.841Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
