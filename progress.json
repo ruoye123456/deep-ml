@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:07:07.573Z",
+  "generated_at": "2026-12-18T07:05:57.742Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -247,6 +247,19 @@
       "last_pushed_at": "2026-12-11T13:07:07.841Z",
       "language": "python",
       "lines": 20
+    },
+    "lab:c69c29bb-d5cd-40b4-bfa1-c76c63334cbd": {
+      "kind": "lab",
+      "id": "c69c29bb-d5cd-40b4-bfa1-c76c63334cbd",
+      "title": "Fill In the Missing Letter",
+      "difficulty": "medium",
+      "category": "Language Modeling",
+      "url": "https://www.deep-ml.com/labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd",
+      "path": "labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd-fill-in-the-missing-letter",
+      "first_solved_at": "2026-12-18T07:05:57.578Z",
+      "last_pushed_at": "2026-12-18T07:05:57.578Z",
+      "language": "python",
+      "lines": 171
     }
   }
 }

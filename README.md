@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**19** solved · 17 problems · 0 labs · 0 math · 2 intuition
+**20** solved · 17 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-03 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Implement FlattenConsecutive Layer for Hierarchical Fusion](https://www.deep-ml.com/problems/1004) | medium | 2026-12-11 | [solution](problems/1004-implement-flattenconsecutive-layer-for-hierarchical-fusion) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-03 | [solution](problems/0009-matrix-times-matrix) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fill In the Missing Letter](https://www.deep-ml.com/labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd) | medium | 2026-12-18 | [solution](labs/c69c29bb-d5cd-40b4-bfa1-c76c63334cbd-fill-in-the-missing-letter) |
 
 ## Intuition
 
