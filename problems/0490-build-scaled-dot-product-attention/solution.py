@@ -15,6 +15,7 @@ def scaled_dot_product_attention(Q: np.ndarray, K: np.ndarray, V: np.ndarray, ma
 
     """
     W = (Q @ K.T) / np.sqrt(K.shape[-1])
+    ## 对None的判断应该是使用is not而不是!=
     if mask is not None:
         ## 应该传进去的是一个bool数组
         W[mask==0] = -np.inf
