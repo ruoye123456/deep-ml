@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:04:45.973Z",
+  "generated_at": "2026-12-24T07:07:15.711Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -351,6 +351,19 @@
       "last_pushed_at": "2026-12-24T06:04:46.882Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:2040": {
+      "kind": "problem",
+      "id": "2040",
+      "title": "Word Embedding Arithmetic: Analogies, Nearest Neighbours and a Direction",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2040",
+      "path": "problems/2040-word-embedding-arithmetic-analogies-nearest-neighbours-and-a-direction",
+      "first_solved_at": "2026-12-24T07:07:16.822Z",
+      "last_pushed_at": "2026-12-24T07:07:16.822Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
