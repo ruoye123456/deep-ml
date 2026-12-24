@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 27 problems · 1 labs · 0 math · 2 intuition
+**31** solved · 28 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -37,6 +37,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-03 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Chat Template Encoding for Instruct Models](https://www.deep-ml.com/problems/1034) | medium | 2026-12-21 | [solution](problems/1034-chat-template-encoding-for-instruct-models) |
 | [Implement FlattenConsecutive Layer for Hierarchical Fusion](https://www.deep-ml.com/problems/1004) | medium | 2026-12-11 | [solution](problems/1004-implement-flattenconsecutive-layer-for-hierarchical-fusion) |
+| [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-24 | [solution](problems/0107-implement-masked-self-attention) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-03 | [solution](problems/0009-matrix-times-matrix) |
 | [Temperature Sampling](https://www.deep-ml.com/problems/378) | medium | 2026-12-24 | [solution](problems/0378-temperature-sampling) |
 
