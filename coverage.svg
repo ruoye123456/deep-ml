@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="465" viewBox="0 0 880 465" role="img" aria-label="Deep-ML coverage: 20 of 2920 problems solved">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="465" viewBox="0 0 880 465" role="img" aria-label="Deep-ML coverage: 21 of 2920 problems solved">
 <style>
   .bg{fill:#ffffff}.tx{fill:#18181b}.dim{fill:#71717a}.none{fill:#e4e4e7}
   .e{fill:#15a349}.m{fill:#d08700}.h{fill:#dc2626}.u{fill:#a1a1aa}
@@ -1307,16 +1307,16 @@
 <rect x="731" y="206" width="7" height="7" rx="1.5" class="none"/>
 <rect x="740" y="206" width="7" height="7" rx="1.5" class="none"/>
 <rect x="749" y="206" width="7" height="7" rx="1.5" class="none"/>
-<text x="20" y="231" class="tx" font-size="11" font-family="ui-monospace,monospace">Pytorch</text>
-<text x="860" y="231" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">2/121</text>
-<rect x="20" y="239" width="7" height="7" rx="1.5" class="e"/>
+<text x="20" y="231" class="tx" font-size="11" font-family="ui-monospace,monospace">NLP</text>
+<text x="860" y="231" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">2/161</text>
+<rect x="20" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="29" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="38" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="47" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="56" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="65" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="74" y="239" width="7" height="7" rx="1.5" class="none"/>
-<rect x="83" y="239" width="7" height="7" rx="1.5" class="e"/>
+<rect x="83" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="92" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="101" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="110" y="239" width="7" height="7" rx="1.5" class="none"/>
@@ -1361,7 +1361,7 @@
 <rect x="461" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="470" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="479" y="239" width="7" height="7" rx="1.5" class="none"/>
-<rect x="488" y="239" width="7" height="7" rx="1.5" class="none"/>
+<rect x="488" y="239" width="7" height="7" rx="1.5" class="e"/>
 <rect x="497" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="506" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="515" y="239" width="7" height="7" rx="1.5" class="none"/>
@@ -1377,7 +1377,7 @@
 <rect x="605" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="614" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="623" y="239" width="7" height="7" rx="1.5" class="none"/>
-<rect x="632" y="239" width="7" height="7" rx="1.5" class="none"/>
+<rect x="632" y="239" width="7" height="7" rx="1.5" class="e"/>
 <rect x="641" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="650" y="239" width="7" height="7" rx="1.5" class="none"/>
 <rect x="659" y="239" width="7" height="7" rx="1.5" class="none"/>
@@ -1430,16 +1430,56 @@
 <rect x="245" y="248" width="7" height="7" rx="1.5" class="none"/>
 <rect x="254" y="248" width="7" height="7" rx="1.5" class="none"/>
 <rect x="263" y="248" width="7" height="7" rx="1.5" class="none"/>
-<text x="20" y="273" class="tx" font-size="11" font-family="ui-monospace,monospace">NLP</text>
-<text x="860" y="273" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">1/161</text>
-<rect x="20" y="281" width="7" height="7" rx="1.5" class="none"/>
+<rect x="272" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="281" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="290" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="299" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="308" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="317" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="326" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="335" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="344" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="353" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="362" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="371" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="380" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="389" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="398" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="407" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="416" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="425" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="434" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="443" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="452" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="461" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="470" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="479" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="488" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="497" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="506" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="515" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="524" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="533" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="542" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="551" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="560" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="569" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="578" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="587" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="596" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="605" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="614" y="248" width="7" height="7" rx="1.5" class="none"/>
+<rect x="623" y="248" width="7" height="7" rx="1.5" class="none"/>
+<text x="20" y="273" class="tx" font-size="11" font-family="ui-monospace,monospace">Pytorch</text>
+<text x="860" y="273" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">2/121</text>
+<rect x="20" y="281" width="7" height="7" rx="1.5" class="e"/>
 <rect x="29" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="38" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="47" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="56" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="65" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="74" y="281" width="7" height="7" rx="1.5" class="none"/>
-<rect x="83" y="281" width="7" height="7" rx="1.5" class="none"/>
+<rect x="83" y="281" width="7" height="7" rx="1.5" class="e"/>
 <rect x="92" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="101" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="110" y="281" width="7" height="7" rx="1.5" class="none"/>
@@ -1484,7 +1524,7 @@
 <rect x="461" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="470" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="479" y="281" width="7" height="7" rx="1.5" class="none"/>
-<rect x="488" y="281" width="7" height="7" rx="1.5" class="e"/>
+<rect x="488" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="497" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="506" y="281" width="7" height="7" rx="1.5" class="none"/>
 <rect x="515" y="281" width="7" height="7" rx="1.5" class="none"/>
@@ -1553,46 +1593,6 @@
 <rect x="245" y="290" width="7" height="7" rx="1.5" class="none"/>
 <rect x="254" y="290" width="7" height="7" rx="1.5" class="none"/>
 <rect x="263" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="272" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="281" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="290" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="299" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="308" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="317" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="326" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="335" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="344" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="353" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="362" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="371" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="380" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="389" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="398" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="407" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="416" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="425" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="434" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="443" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="452" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="461" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="470" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="479" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="488" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="497" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="506" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="515" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="524" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="533" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="542" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="551" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="560" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="569" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="578" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="587" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="596" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="605" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="614" y="290" width="7" height="7" rx="1.5" class="none"/>
-<rect x="623" y="290" width="7" height="7" rx="1.5" class="none"/>
 <text x="20" y="315" class="tx" font-size="11" font-family="ui-monospace,monospace">Statistics</text>
 <text x="860" y="315" class="dim" font-size="11" text-anchor="end" font-family="ui-monospace,monospace">1/96</text>
 <rect x="20" y="323" width="7" height="7" rx="1.5" class="e"/>
@@ -2025,5 +2025,5 @@
 <rect x="335" y="425" width="7" height="7" rx="1.5" class="none"/>
 <rect x="344" y="425" width="7" height="7" rx="1.5" class="none"/>
 <rect x="353" y="425" width="7" height="7" rx="1.5" class="none"/>
-<text x="20" y="456" class="dim" font-size="10.5" font-family="ui-monospace,monospace">20 of 2920 problems solved on Deep-ML  ·  top 8 categories shown</text>
+<text x="20" y="456" class="dim" font-size="10.5" font-family="ui-monospace,monospace">21 of 2920 problems solved on Deep-ML  ·  top 8 categories shown</text>
 </svg>

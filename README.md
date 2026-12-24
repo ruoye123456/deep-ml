@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 20 problems · 1 labs · 0 math · 2 intuition
+**24** solved · 21 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Construct Next-Token Prediction Targets](https://www.deep-ml.com/problems/954) | easy | 2026-12-21 | [solution](problems/0954-construct-next-token-prediction-targets) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-10-26 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-03 | [solution](problems/0116-derivative-of-a-polynomial) |
+| [Greedy Autoregressive Text Generation](https://www.deep-ml.com/problems/1070) | easy | 2026-12-24 | [solution](problems/1070-greedy-autoregressive-text-generation) |
 | [Implement a Sequential Container for Neural Network Layers](https://www.deep-ml.com/problems/1006) | easy | 2026-12-11 | [solution](problems/1006-implement-a-sequential-container-for-neural-network-layers) |
 | [Matrix Determinant & Trace](https://www.deep-ml.com/problems/195) | easy | 2026-12-03 | [solution](problems/0195-matrix-determinant-trace) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-03 | [solution](problems/0001-matrix-vector-dot-product) |
