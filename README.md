@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**28** solved · 25 problems · 1 labs · 0 math · 2 intuition
+**29** solved · 26 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Receptive Field of Dilated Causal Convolutions](https://www.deep-ml.com/problems/1386) | easy | 2026-12-11 | [solution](problems/1386-receptive-field-of-dilated-causal-convolutions) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-03 | [solution](problems/0003-reshape-matrix) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-03 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
+| [Simple Self-Attention Without Trainable Weights](https://www.deep-ml.com/problems/955) | easy | 2026-12-24 | [solution](problems/0955-simple-self-attention-without-trainable-weights) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-03 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-03 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [Word Embedding Arithmetic: Analogies, Nearest Neighbours and a Direction](https://www.deep-ml.com/problems/2040) | easy | 2026-12-24 | [solution](problems/2040-word-embedding-arithmetic-analogies-nearest-neighbours-and-a-direction) |
