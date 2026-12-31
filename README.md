@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 31 problems · 1 labs · 0 math · 2 intuition
+**35** solved · 32 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Construct Next-Token Prediction Targets](https://www.deep-ml.com/problems/954) | easy | 2026-12-21 | [solution](problems/0954-construct-next-token-prediction-targets) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-10-26 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-03 | [solution](problems/0116-derivative-of-a-polynomial) |
+| [Generate Input-Target Batches for Language Model Training](https://www.deep-ml.com/problems/1080) | easy | 2026-12-31 | [solution](problems/1080-generate-input-target-batches-for-language-model-training) |
 | [Greedy Autoregressive Text Generation](https://www.deep-ml.com/problems/1070) | easy | 2026-12-24 | [solution](problems/1070-greedy-autoregressive-text-generation) |
 | [How Long Would Training Take? Compute from Parameters and Tokens](https://www.deep-ml.com/problems/2039) | easy | 2026-12-24 | [solution](problems/2039-how-long-would-training-take-compute-from-parameters-and-tokens) |
 | [Implement a Sequential Container for Neural Network Layers](https://www.deep-ml.com/problems/1006) | easy | 2026-12-11 | [solution](problems/1006-implement-a-sequential-container-for-neural-network-layers) |
