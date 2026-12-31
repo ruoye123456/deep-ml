@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:52:30.050Z",
+  "generated_at": "2026-12-31T07:59:08.996Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -429,6 +429,19 @@
       "last_pushed_at": "2026-12-24T10:52:31.186Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:2041": {
+      "kind": "problem",
+      "id": "2041",
+      "title": "Multi-Head Attention Two Ways: Value-Up per Head vs One Output Matrix",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2041",
+      "path": "problems/2041-multi-head-attention-two-ways-value-up-per-head-vs-one-output-matrix",
+      "first_solved_at": "2026-12-31T07:59:10.403Z",
+      "last_pushed_at": "2026-12-31T07:59:10.403Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**33** solved · 30 problems · 1 labs · 0 math · 2 intuition
+**34** solved · 31 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement FlattenConsecutive Layer for Hierarchical Fusion](https://www.deep-ml.com/problems/1004) | medium | 2026-12-11 | [solution](problems/1004-implement-flattenconsecutive-layer-for-hierarchical-fusion) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-24 | [solution](problems/0107-implement-masked-self-attention) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-03 | [solution](problems/0009-matrix-times-matrix) |
+| [Multi-Head Attention Two Ways: Value-Up per Head vs One Output Matrix](https://www.deep-ml.com/problems/2041) | medium | 2026-12-31 | [solution](problems/2041-multi-head-attention-two-ways-value-up-per-head-vs-one-output-matrix) |
 | [Temperature Sampling](https://www.deep-ml.com/problems/378) | medium | 2026-12-24 | [solution](problems/0378-temperature-sampling) |
 
 ## Labs
